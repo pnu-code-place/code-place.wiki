@@ -1,7 +1,7 @@
 API url = ~/api/post
 
 
-1. GET
+##1. GET
 
 아무것도 넣지 않은 요청 -> 모든 Post 반환
 
@@ -16,7 +16,7 @@ Query String
   - ?**keyword**={문자열} : 제목 or 작성자 or 관련문제에 특정 키워드가 들어가있는 post를 가져 옴 (검색 기능)
 
 
-2. POST
+##2. POST
 
 Body(JSON)
   - **"title"**: {문자열} -> 제목
@@ -29,7 +29,7 @@ Body(JSON)
   - **"related_problem_id"**: {숫자} -> post가 질문글일 때 해당 problem의 id를 넣어야 함.
 
 
-3. PUT
+##3. PUT
 
 Body(JSON)
   - **"post_id"**: {숫자} -> 수정하고 싶은 post의 id
@@ -37,7 +37,7 @@ Body(JSON)
   * POST 요청 때 넣을 수 있는 "title", "body", "category", "related_problem_id" 중 바꾸고 싶은 것만 Body에 추가
 
 
-4. DELETE
+##4. DELETE
 
 Body(JSON)
   - **"post_id"**: 삭제하고 싶은 post의 id
