@@ -36,10 +36,18 @@ feat : 드롭다운 구현
 작성된 드롭다운 사용법은 코드의 주석을 참고하세요.
 ```
 
+### 타입
+
 feat: 새로운 기능 추가
+
 fix: 버그 수정
+
 docs: 문서 수정
+
 style: 페이지의 스타일 수정
+
 refact: 코드 리팩토링
+
 chore: 빌드 업무 수정, 패키지 매니저 수정
+
 [커밋 메시지 컨벤션](https://www.conventionalcommits.org/ko/v1.0.0/)
