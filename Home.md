@@ -1,1 +1,1 @@
-Welcome to the OnlineJudge wiki!
+Welcome to the CSEP wiki!
