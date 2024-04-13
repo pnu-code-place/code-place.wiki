@@ -14,7 +14,7 @@ _이 페이지는 CSEP 팀의 Workflow를 통일하기 위해 작성되었습니
 
 **이미지의 절차에 맞게 이슈를 등록해주세요.**
 
-1. Issue 컨벤션에 맞추어 `Issue 제목`을 작성합니다.
+1. [Issue 컨벤션](https://github.com/PNU-CSEP/CSEP/wiki/Convention#commit)에 맞추어 `Issue 제목`을 작성합니다.
 2. `Issue 내용`을 작성합니다.
 3. `할당자(Assignees)`를 등록합니다.
 4. `라벨`을 설정합니다.
