@@ -1,4 +1,4 @@
-# CSEP Wiki Index
+# CSEP Wiki Home
 
 ## 컨벤션
 
