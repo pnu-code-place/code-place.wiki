@@ -35,7 +35,7 @@ _이 페이지는 CSEP 팀의 Workflow를 통일하기 위해 작성되었습니
 
 ## **작업 중**
 - 원격 브랜치를 로컬 브랜치로 가져와서 각자 작업합니다.
-- 커밋 컨벤션을 지켜서 작업해주세요.
+- [커밋 컨벤션](https://github.com/PNU-CSEP/CSEP/wiki/Convention#%ED%83%80%EC%9E%85)을 지켜서 작업해주세요.
 
 <br>
 
