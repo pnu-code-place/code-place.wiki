@@ -67,6 +67,7 @@ feat : 드롭다운 구현
 - `[CHORE]` : 빌드 업무 수정 및 기타 등등
 - `[REFACT]` : 기능엔 영향이 없는 코드 리팩토링
 - `[DOCS]` : README 작성 등
+- `[BUGFIX]`: 버그 수정
 
 ### Issue Template
 - ```**TODO**(필수)```: 해야할 일을 작성합니다.
