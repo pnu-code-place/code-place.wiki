@@ -1,5 +1,7 @@
 # Git Convention
 
+[CSEP팀의 Workflow](https://github.com/PNU-CSEP/CSEP/wiki/CSEP-%ED%8C%80%EC%9D%98-Workflow)를 위한 컨벤션입니다.
+
 ## Branch
 
 ### 브랜치 종류
@@ -42,13 +44,14 @@ feat : 드롭다운 구현
 
 ### 타입
 
-- `feat`: 새로운 기능 추가
+- `feat`: 기능 개발 및 기존에 존재했던 기능 변경
 - `fix`: 버그 수정
-- `docs`: 문서 수정
-- `style`: 페이지의 스타일 수정
+- `docs`: 문서 수정(README 등)
+- `design`: 페이지의 스타일 관련
+- `assets`: 새로운 디자인 파일 수정 및 추가(이미지 및 정적 파일)
 - `refact`: 코드 리팩토링
-- `chore`: 빌드 업무 수정, 패키지 매니저 수정, 기타 잡무
-- `assets`: 새로운 디자인 파일 수정 및 추가(이미지 및 정적파일)
+- `chore`: 빌드 업무 수정, 패키지 매니저 수정, 기타 등등
+- `test`: 테스트 코드 작성 및 수정
 
 [커밋 메시지 컨벤션](https://www.conventionalcommits.org/ko/v1.0.0/)
 
