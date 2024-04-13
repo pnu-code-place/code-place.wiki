@@ -1,6 +1,6 @@
 # CSEP Wiki Home
 
-## 컨벤션
+## 팀 컨벤션
 
 - [Branch Convention](https://github.com/PNU-CSEP/CSEP/wiki/CSEP-%ED%8C%80%EC%9D%98-Convention#branch)
 - [Commit Convention](https://github.com/PNU-CSEP/CSEP/wiki/CSEP-%ED%8C%80%EC%9D%98-Convention#commit)
